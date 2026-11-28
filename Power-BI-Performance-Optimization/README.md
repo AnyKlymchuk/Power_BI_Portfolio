@@ -1,65 +1,48 @@
-# Power BI Performance Optimization — From 8 Hours to 30 Minutes
+# ⚡ Dashboard Performance Optimization
 
-> **Professional case study · Anonymized**  
-> **Role:** Power BI Developer / BI Engineer  
-> **Focus:** Data modeling, ETL optimization, refresh performance, reporting reliability
+**Tools:** Power BI · Databricks · Data Modeling (Star Schema)
 
-## Business problem
+> **Professional case study — anonymized**
 
-A business reporting solution was built around four fact tables:
+## Problem
 
-- Sales Product
-- Plan-Fact
-- Channels
-- Network
+A sales dashboard used **four separate fact tables**: Sales Product, Plan-Fact, Channels and Network. The tables had overlapping columns, such as orders and dates. The data model was heavy, and the **refresh took approximately 8 hours**.
 
-The reporting model was difficult to maintain and slow to refresh. A full refresh took approximately **8 hours**, limiting how quickly the team could work with updated data.
+## Solution
 
-## My contribution
+- I **combined the four fact tables into one** fact table.
+- I **created dimension tables** for descriptive data such as services, clients and channels.
+- We **moved the data model to the database (Databricks)** so that more processing happened upstream rather than in the reporting layer.
+- We **removed unused columns** and moved descriptive columns to the dimension tables.
+- The model **became a star schema**: one fact table connected to several dimension tables.
 
-1. **Consolidated the reporting facts.** I combined four fact-table flows into one consolidated fact table, organized around reusable dimension tables.
-2. **Helped streamline the data model.** We moved the modeling logic toward a cleaner fact-and-dimension structure and organized data preparation upstream, reducing unnecessary work in the Power BI reporting layer.
-3. **Reduced model width.** We removed unused columns and moved descriptive attributes (such as names and classifications) into dimension tables where appropriate.
-4. **Improved maintainability.** The simplified model made relationships and calculations easier to trace and troubleshoot.
+### Before → After
 
-## Architecture overview
+**Before:** Four overlapping fact tables → complex Power BI model → ~8-hour refresh
 
-**Before**
-
-`Sales Product + Plan-Fact + Channels + Network → complex reporting model → slow Power BI refresh`
-
-**After**
-
-`Source data → upstream data preparation → consolidated fact table + dimension tables → Power BI semantic model → dashboards`
-
-The architecture shown is conceptual. It does not reveal company data, credentials, internal infrastructure, or production code.
+**After:** Databricks / database processing → one fact table + dimension tables (star schema) → Power BI → ~30-minute refresh
 
 ## Result
 
-| Metric | Before | After |
-| --- | ---: | ---: |
-| Full report refresh | ~8 hours | ~30 minutes |
-| Time reduction | — | ~93.75% |
-| Relative refresh speed | 1× | ~16× |
+| Outcome | Before | After |
+| --- | --- | --- |
+| Refresh time | ~8 hours | **~30 minutes** |
+| Fact tables | Four | **One consolidated fact table** |
+| Model structure | Heavy, repeated attributes | **Smaller, cleaner star schema** |
+| Refresh improvement | — | **~16× faster (~93.75% less time)** |
 
-**Impact:** Fresher reporting data, a leaner model, and less time spent waiting for refreshes.
+The resulting model became easier to maintain and support.
 
-*The timing is a reported project outcome; this public portfolio does not include production refresh logs. Measurements should be compared using the same refresh scope and environment.*
+## My role and team contributions
 
-## Skills demonstrated
+**I:** Combined four fact tables and created dimension tables.
 
-- Power BI performance optimization
-- Fact and dimension modeling (star schema principles)
-- ETL and data preparation
-- Data model simplification
-- Removing unused columns
-- Reporting maintenance and troubleshooting
-- Collaboration on data model improvements
+**We:** Moved the model to Databricks, removed unused columns and moved descriptive attributes into dimensions.
 
 ## Interview summary (B1 English)
 
-> We had a Power BI report with four fact tables: Sales Product, Plan-Fact, Channels, and Network. The refresh took around eight hours. I combined the four fact tables into one fact table with dimension tables. Then we improved the data model and removed unnecessary columns. As a result, the refresh time went down to around thirty minutes.
+> We had a Power BI report with four fact tables: Sales Product, Plan-Fact, Channels and Network. The refresh took eight hours. I combined the four fact tables into one fact table and created dimension tables. Then we moved the data model to Databricks and removed unused columns. As a result, the refresh time went down to about thirty minutes.
 
 ## Confidentiality
 
-This is an anonymized professional experience summary. No employer data, patient data, internal queries, or confidential files are published. Specific database platforms are intentionally omitted unless verified.
+Data and company names are not shown for confidentiality reasons. This is a professional experience summary, not a public demo with company source code or datasets. Refresh timings are reported project outcomes; production logs are not published.
