@@ -4,6 +4,11 @@ Portfolio projects focused on Power BI, SQL, PostgreSQL, DAX, Power Query, data 
 
 ## Featured projects
 
+### [Power BI Troubleshooting & Error Fixing — Case Library](Power-BI-Troubleshooting)
+A case library of filter/year issues, Power Query repairs, refresh errors, pricing anomalies, and SQL/ETL data-quality investigations. Includes a method for documenting ChatGPT-assisted diagnostics separately from verified fixes.
+
+**Skills:** DAX · Power Query (M) · SQL · Root-Cause Analysis · Validation · Troubleshooting
+
 ### [Bank Account Reconciliation — Analytics Workflow](Bank-Account-Reconciliation)
 Financial data reconciliation approach: compare bank transactions with accounting entries, preserve original amounts, identify unmatched records and investigate timing or currency differences. *Documented workflow outline; no confidential bank data published.*
 
