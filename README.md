@@ -4,6 +4,11 @@ Portfolio projects focused on Power BI, SQL, PostgreSQL, DAX, Power Query, data 
 
 ## Featured projects
 
+### [SQL ELT & Analytics Engineering — End-to-End Demo](SQL-ELT-Analytics-Engineering/)
+PostgreSQL raw → staging → mart, incremental UPSERT, SCD Type 2, data quality controls, reconciliation, GitHub Actions and optional Delta Lake translation. Synthetic data only; CI run has not yet been independently confirmed.
+
+**Skills:** SQL · PostgreSQL · ELT · SCD2 · Star Schema · Data Quality · Automation
+
 ### [Power BI Troubleshooting & Error Fixing — Case Library](Power-BI-Troubleshooting)
 A case library of filter/year issues, Power Query repairs, refresh errors, pricing anomalies, and SQL/ETL data-quality investigations. Includes a method for documenting ChatGPT-assisted diagnostics separately from verified fixes.
 
