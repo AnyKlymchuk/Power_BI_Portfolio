@@ -4,12 +4,13 @@
 **Repository:** https://github.com/AnyKlymchuk/Power_BI_Portfolio  
 **Live website:** https://anyklymchuk.github.io/Power_BI_Portfolio/
 
-This register preserves **all 14 distinct project/case entries currently displayed on the portfolio site's Projects section**, including restored historical entries and newly added cases. It does not delete, replace, or merge the underlying projects.
+This register preserves **all 15 distinct project/case entries currently displayed on the portfolio site's Projects section**, including restored historical entries and newly added cases. It does not delete, replace, or merge the underlying projects.
 
 ## Project inventory
 
 | # | Project / case | Category | What it demonstrates | Repository documentation / status |
 |---|---|---|---|---|
+| 15 | [SQL ELT & Analytics Engineering — End-to-End](SQL-ELT-Analytics-Engineering/) | SQL / Data Engineering | Synthetic raw → staging → mart, UPSERT, SCD2, DQ, reconciliation, GitHub Actions, optional Databricks reference | **README and SQL files verified; CI success not yet verified** |
 | 01 | [Power BI Error Fixing — Real Debugging Cases](Power-BI-Troubleshooting/) | Troubleshooting | Year-filter issue, Power Query fixes, refresh errors, SQL/ETL diagnostics; distinguishes reported from verified details | **README verified** |
 | 02 | [Dashboard Performance Optimization — 8h → 30min](Power-BI-Performance-Optimization/) | Performance | Consolidation of four fact tables, dimensions, Databricks architecture, faster refresh | **README verified** |
 | 03 | ETL Monitoring & Data Quality | ETL / Monitoring | Refresh states, last successful run, duration and missing-data signals | **Website description only**; dedicated README not established |
@@ -48,7 +49,7 @@ These cases can be turned into separately named GitHub folders with sanitized be
 
 ## Other previously discussed portfolio topics — awaiting repository verification
 
-Earlier work discussions also named Sales & Loyalty, HR, Warehouse, P&L, Forecast, CEO / Plan-Fact, Channel, SEO, Sales by Channel, Sales Product and Network Difference reports. **Their names are retained here as a recovery checklist, not counted in the 14 current website cards** because individual published files or locations have not been verified during this audit.
+Earlier work discussions also named Sales & Loyalty, HR, Warehouse, P&L, Forecast, CEO / Plan-Fact, Channel, SEO, Sales by Channel, Sales Product and Network Difference reports. **Their names are retained here as a recovery checklist, not counted in the 15 current website cards** because individual published files or locations have not been verified during this audit.
 
 ## Next restoration work
 
