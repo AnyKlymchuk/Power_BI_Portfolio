@@ -1,0 +1,46 @@
+name: SQL ELT Demo CI
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'SQL-ELT-Analytics-Engineering/**'
+      - '.github/workflows/sql-elt-demo.yml'
+  schedule:
+    - cron: '15 7 * * 1'
+jobs:
+  test-sql-elt:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: portfolio
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres -d portfolio"
+          --health-interval 10s --health-timeout 5s --health-retries 5
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: portfolio
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PostgreSQL client
+        run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      - name: Run initial and incremental loads
+        working-directory: SQL-ELT-Analytics-Engineering
+        shell: bash
+        run: |
+          set -euo pipefail
+          for f in sql/00_schema.sql sql/01_seed_synthetic.sql sql/02_incremental_staging.sql sql/03_build_mart.sql sql/04_incremental_batch.sql sql/02_incremental_staging.sql sql/03_build_mart.sql; do
+            psql -v ON_ERROR_STOP=1 -f "$f"
+          done
+          # Confirm an idempotent second processing pass.
+          psql -v ON_ERROR_STOP=1 -f sql/02_incremental_staging.sql
+          psql -v ON_ERROR_STOP=1 -f sql/03_build_mart.sql
+          psql -v ON_ERROR_STOP=1 -f sql/05_data_quality_tests.sql
+          psql -v ON_ERROR_STOP=1 -f sql/06_reconciliation.sql
