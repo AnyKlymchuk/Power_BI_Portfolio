@@ -4,6 +4,11 @@ Portfolio projects focused on Power BI, SQL, PostgreSQL, DAX, Power Query, data 
 
 ## Featured projects
 
+### [From Excel to Power BI — Automated Reporting Systems](Excel-to-Power-BI/)
+Professional experience case study covering Excel reporting migrations, Power Query, SQL/PostgreSQL, Dataflows, modeling, DAX, reconciliation, refresh automation, and operational handover. Includes a full professional experience overview and migration checklist.
+
+**Skills:** Excel · Power BI · Power Query · SQL · DAX · ETL · Data Quality
+
 ### [SQL ELT & Analytics Engineering — End-to-End Demo](SQL-ELT-Analytics-Engineering/)
 PostgreSQL raw → staging → mart, incremental UPSERT, SCD Type 2, data quality controls, reconciliation, GitHub Actions and optional Delta Lake translation. Synthetic data only; CI run has not yet been independently confirmed.
 

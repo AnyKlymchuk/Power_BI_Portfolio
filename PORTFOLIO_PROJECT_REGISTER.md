@@ -54,3 +54,11 @@ Earlier work discussions also named Sales & Loyalty, HR, Warehouse, P&L, Forecas
 ## Next restoration work
 
 Locate older assets through repository history and reinstate missing linked files **without overwriting current work**. For all documented cases, add evidence, anonymized screenshots, before/after code and QA checks only when those materials are available.
+
+## Added 29 November 2026 — From Excel to Power BI
+
+| Project / case | Category | What it demonstrates | Repository documentation / status |
+| --- | --- | --- | --- |
+| [From Excel to Power BI — Automated Reporting Systems](Excel-to-Power-BI/) | Migration / Reporting Automation | Excel, Power Query, SQL/PostgreSQL, Dataflows, modeling, DAX, reconciliation, refresh and handover; broader professional experience | README, professional experience overview and migration checklist added; documentation case study, no PBIX or production dataset included |
+
+Added a new homepage project card and root README link. The earlier 28 November inventory remains a historical snapshot; all existing homepage project headings were preserved in this update.
