@@ -1,0 +1,52 @@
+Table,Column,PowerQueryType
+dim_date,date,type date
+dim_date,year,Int64.Type
+dim_date,month,Int64.Type
+dim_date,month_end,type date
+dim_employee,employee_id,Int64.Type
+dim_employee,hire_date,type date
+dim_employee,leave_date,type date
+dim_employee,leave_type,type text
+dim_employee,leave_reason,type text
+dim_employee,gender,type text
+dim_employee,age_band,type text
+dim_employee,recruitment_source,type text
+dim_employee,location_id,Int64.Type
+dim_employee,grade_id,Int64.Type
+dim_employee,job_id,Int64.Type
+dim_employee,shift,type text
+dim_employee,manager_employee_id,Int64.Type
+dim_grade,grade_id,Int64.Type
+dim_grade,grade,type text
+dim_job,job_id,Int64.Type
+dim_job,job_family,type text
+dim_location,location_id,Int64.Type
+dim_location,site,type text
+dim_location,site_type,type text
+fact_absence,absence_id,Int64.Type
+fact_absence,employee_id,Int64.Type
+fact_absence,location_id,Int64.Type
+fact_absence,shift,type text
+fact_absence,absence_date,type date
+fact_absence,days_lost,Int64.Type
+fact_engagement_survey,response_id,Int64.Type
+fact_engagement_survey,survey_date,type date
+fact_engagement_survey,location_id,Int64.Type
+fact_engagement_survey,enps_score,Int64.Type
+fact_headcount_monthly,employee_id,Int64.Type
+fact_headcount_monthly,snapshot_date,type date
+fact_headcount_monthly,location_id,Int64.Type
+fact_headcount_monthly,grade_id,Int64.Type
+fact_headcount_monthly,job_id,Int64.Type
+fact_headcount_monthly,shift,type text
+fact_headcount_monthly,hourly_pay,type number
+fact_headcount_monthly,contract_hours,Int64.Type
+fact_headcount_monthly,available_days,type number
+fact_recruitment,requisition_id,Int64.Type
+fact_recruitment,location_id,Int64.Type
+fact_recruitment,job_id,Int64.Type
+fact_recruitment,opened_date,type date
+fact_recruitment,filled_date,type date
+fact_recruitment,recruitment_source,type text
+fact_recruitment,offers,Int64.Type
+fact_recruitment,accepted_offers,Int64.Type
