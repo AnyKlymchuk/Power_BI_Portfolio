@@ -62,3 +62,8 @@ Locate older assets through repository history and reinstate missing linked file
 | [From Excel to Power BI — Automated Reporting Systems](Excel-to-Power-BI/) | Migration / Reporting Automation | Excel, Power Query, SQL/PostgreSQL, Dataflows, modeling, DAX, reconciliation, refresh and handover; broader professional experience | README, professional experience overview and migration checklist added; documentation case study, no PBIX or production dataset included |
 
 Added a new homepage project card and root README link. The earlier 28 November inventory remains a historical snapshot; all existing homepage project headings were preserved in this update.
+
+
+## People Analytics — Workforce & Retention
+- Project: [People-Analytics-PowerBI](People-Analytics-PowerBI/)
+- Status: AI-assisted practice starter; synthetic source generator, M, DAX, model and report specification committed. Native Power BI report and validation pending.
