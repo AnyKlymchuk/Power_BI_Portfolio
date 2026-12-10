@@ -45,3 +45,7 @@ ETL/data pipeline portfolio project using Python and PostgreSQL.
 ---
 
 I build reporting solutions from raw data to validated business dashboards: source preparation → SQL / Power Query → data model → DAX → visualization → refresh and QA.
+
+
+### People Analytics — Power BI starter
+[Project documentation and source code](People-Analytics-PowerBI/) — AI-assisted practice template with nine reproducible synthetic CSV tables, DAX, dimensional modelling and dashboard specifications. Native Power BI implementation pending.
