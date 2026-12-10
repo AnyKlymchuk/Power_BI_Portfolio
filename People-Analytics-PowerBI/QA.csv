@@ -1,0 +1,10 @@
+Table,Rows,Columns,Duplicate full rows
+dim_date,1004,4,0
+dim_employee,1555,13,0
+dim_grade,4,2,0
+dim_job,4,2,0
+dim_location,11,3,0
+fact_absence,2167,6,0
+fact_engagement_survey,2310,4,0
+fact_headcount_monthly,27329,9,0
+fact_recruitment,1555,8,0
