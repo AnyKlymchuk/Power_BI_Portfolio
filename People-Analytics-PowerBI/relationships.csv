@@ -1,0 +1,15 @@
+From,Key,To,KeyTo,Status,Direction
+dim_date,date,fact_headcount_monthly,snapshot_date,Active,Single
+dim_date,date,fact_recruitment,filled_date,Active,Single
+dim_date,date,fact_absence,absence_date,Active,Single
+dim_date,date,fact_engagement_survey,survey_date,Active,Single
+dim_location,location_id,dim_employee,location_id,Active,Single
+dim_location,location_id,fact_recruitment,location_id,Active,Single
+dim_location,location_id,fact_engagement_survey,location_id,Active,Single
+dim_grade,grade_id,dim_employee,grade_id,Active,Single
+dim_job,job_id,dim_employee,job_id,Active,Single
+dim_job,job_id,fact_recruitment,job_id,Active,Single
+dim_employee,employee_id,fact_headcount_monthly,employee_id,Active,Single
+dim_employee,employee_id,fact_absence,employee_id,Active,Single
+dim_date,date,dim_employee,hire_date,Inactive,Single
+dim_date,date,dim_employee,leave_date,Inactive,Single
